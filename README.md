@@ -1,3 +1,13 @@
+# MeshSwap Router
+
+MeshSwap routes MST/WETH swaps on GIWA Sepolia through the Universal Router. This repository hosts the router source used by the swap integration on mst.money.
+
+[mst.money](https://mst.money/) · [Open MeshSwap](https://mst.money/defi/swap) · [GIWA contracts](https://doc.mst.money/docs/contracts#giwa-contracts)
+
+The [MST contracts workspace](https://github.com/meshcode-ai/mst-contracts) pins [Uniswap Universal Router 2.2.0](https://github.com/Uniswap/universal-router/tree/64027f3372aa235734207c4e05667204f6f927e1) for reproducible builds.
+
+---
+
 # Universal Router
 
 Please read the [Contributions](https://github.com/Uniswap/universal-router#contributions) section before submitting a Pull Request.
