@@ -6,6 +6,18 @@ MeshSwap routes MST/WETH swaps on GIWA Sepolia through the Universal Router. Thi
 
 The [MST contracts workspace](https://github.com/meshcode-ai/mst-contracts) pins [Uniswap Universal Router 2.2.0](https://github.com/Uniswap/universal-router/tree/64027f3372aa235734207c4e05667204f6f927e1) for reproducible builds.
 
+## GIWA Sepolia source verification
+
+The GIWA Sepolia explorer (chain ID 91342) publishes the verified source for these deployments.
+
+| Contract         | Address and source                                                                                                                               | Explorer match |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
+| Universal Router | [`0x2cb2b4B152B342D1cF04Fee22115d48f201991D9`](https://sepolia-explorer.giwa.io/address/0x2cb2b4B152B342D1cF04Fee22115d48f201991D9?tab=contract) | Partial Match  |
+
+The explorer shows Partial Match because the deployed bytecode omits the Solidity metadata hash. Recompilation reproduced the creation bytecode in the deployment transaction.
+
+[GIWA networks and contracts](https://doc.mst.money/docs/contracts#giwa-contracts)
+
 <details>
 
 <summary>Upstream reference · Uniswap Universal Router</summary>
