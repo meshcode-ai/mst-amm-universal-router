@@ -6,7 +6,9 @@ MeshSwap routes MST/WETH swaps on GIWA Sepolia through the Universal Router. Thi
 
 The [MST contracts workspace](https://github.com/meshcode-ai/mst-contracts) pins [Uniswap Universal Router 2.2.0](https://github.com/Uniswap/universal-router/tree/64027f3372aa235734207c4e05667204f6f927e1) for reproducible builds.
 
----
+<details>
+
+<summary>Upstream reference · Uniswap Universal Router</summary>
 
 # Universal Router
 
@@ -236,3 +238,5 @@ forge script --broadcast \
 script/deployParameters/DeployUniversalRouter.s.sol:DeployUniversalRouter \
 <pathToJSON>
 ```
+
+</details>
